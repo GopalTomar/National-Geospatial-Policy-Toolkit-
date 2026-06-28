@@ -1,0 +1,56 @@
+# Secrets — never commit
+.env
+*.key
+
+# Runtime / generated
+data/app.db
+*.sqlite
+*.sqlite3
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Local framework docs & boundaries are user-supplied; keep folders, ignore large drops
+# (uncomment the next two lines if you do NOT want to track them)
+# data/framework/*.pdf
+# data/geojson/*.geojson
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual Environment
+.venv/
+venv/
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Environment Variables
+.env
+
+# VS Code
+.vscode/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Python cache
+.pytest_cache/
+.mypy_cache/
